@@ -1,0 +1,54 @@
+!SESSION 2026-04-15 17:01:30.819 -----------------------------------------------
+eclipse.buildId=Version 1.19.0
+java.version=21.0.3
+java.vendor=Eclipse Adoptium
+BootLoader constants: OS=win32, ARCH=x86_64, WS=win32, NL=ru_RU
+Command-line arguments:  -os win32 -ws win32 -arch x86_64
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 4 4 2026-04-15 17:01:54.583
+!MESSAGE CubeMX plugin appears to be active, Log4j initialization might be too late.
+
+!ENTRY com.st.stm32cube.ide.mcu.informationcenter 1 1 2026-04-15 17:01:54.585
+!MESSAGE Log4j2 initialized with config file C:\Users\Александра\Documents\ibt_2_control\cascade_control_1_ibt_2\.metadata\.log4j2.xml
+
+!ENTRY org.eclipse.core.net 1 0 2026-04-15 17:01:56.910
+!MESSAGE System property http.proxyHost is set to 127.0.0.1 but should not be set.
+
+!ENTRY org.eclipse.core.net 1 0 2026-04-15 17:01:56.911
+!MESSAGE System property http.proxyPort is set to 10809 but should not be set.
+
+!ENTRY org.eclipse.core.net 1 0 2026-04-15 17:01:56.912
+!MESSAGE System property https.proxyHost is set to 127.0.0.1 but should not be set.
+
+!ENTRY org.eclipse.core.net 1 0 2026-04-15 17:01:56.912
+!MESSAGE System property https.proxyPort is set to 10809 but should not be set.
+
+!ENTRY com.st.stm32cube.ide.mcu.ide 1 1 2026-04-15 17:02:16.216
+!MESSAGE Started RMI Server, listening on port 41337
+
+!ENTRY org.eclipse.core.jobs 2 2 2026-04-15 17:02:27.077
+!MESSAGE Job found still running after platform shutdown.  Jobs should be canceled by the plugin that scheduled them during shutdown: org.eclipse.ui.internal.Workbench$39 RUNNING
+	 at org.jdom.ContentList$FilterListIterator.nextIndex(ContentList.java:833)
+	 at org.jdom.ContentList$FilterListIterator.hasNext(ContentList.java:785)
+	 at com.st.microxplorer.db.RulesReader.<init>(RulesReader.java:53)
+	 at com.st.microxplorer.db.DbConfProperties.loadCompatibilityRules(DbConfProperties.java:242)
+	 at com.st.microxplorer.mxsystem.ProjectFactory.<init>(ProjectFactory.java:104)
+	 at com.st.microxplorer.plugins.filemanager.iocCompare.IocComparePanel.<init>(IocComparePanel.java:142)
+	 at com.st.microxplorer.plugins.filemanager.engine.MainFileManager.userCompareProjectsTool(MainFileManager.java:297)
+	 at com.st.microxplorer.plugins.filemanager.FileManagerView.getSpecificTask(FileManagerView.java:338)
+	 at com.st.microxplorer.plugins.tools.ToolsMainPanel.<init>(ToolsMainPanel.java:65)
+	 at com.st.microxplorer.plugins.tools.ToolsView.getUI(ToolsView.java:118)
+	 at com.st.microxplorer.plugin.PluginManage.PluginDiscovery(PluginManage.java:103)
+	 at com.st.microxplorer.maingui.MainPanel.initialization(MainPanel.java:332)
+	 at com.st.microxplorer.maingui.AppletMainFrameCubeIde.init(AppletMainFrameCubeIde.java:242)
+	 at com.st.stm32cube.common.mx.core.CubeMxInstance.<init>(CubeMxInstance.java:117)
+	 at com.st.stm32cube.common.mx.core.CubeMxInstance.getInstance(CubeMxInstance.java:91)
+	 at com.st.stm32cube.common.mx.userauth.UserAuthAdapter.<init>(UserAuthAdapter.java:25)
+	 at com.st.stm32cube.common.mx.userauth.UserAuthProvider.getUserAuthAdapter(UserAuthProvider.java:16)
+	 at com.st.stm32cube.common.ecosystemintegration.ui.core.MCUEcoSystemIntegrationUiHelper.getUserAuth(MCUEcoSystemIntegrationUiHelper.java:100)
+	 at com.st.stm32cube.ide.mcu.userauth.UserAuthStartup.earlyStartup(UserAuthStartup.java:32)
+	 at org.eclipse.ui.internal.EarlyStartupRunnable.runEarlyStartup(EarlyStartupRunnable.java:79)
+	 at org.eclipse.ui.internal.EarlyStartupRunnable.run(EarlyStartupRunnable.java:55)
+	 at org.eclipse.core.runtime.SafeRunner.run(SafeRunner.java:47)
+	 at org.eclipse.ui.internal.Workbench$39.run(Workbench.java:2733)
+	 at org.eclipse.core.internal.jobs.Worker.run(Worker.java:63)
